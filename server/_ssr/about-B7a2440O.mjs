@@ -392,70 +392,70 @@ function AboutPage() {
 				})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("section", {
-				className: "bg-sand px-5 py-28 sm:px-8 sm:py-32 lg:px-12 lg:py-36",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "mx-auto max-w-[1280px]",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "bg-sand px-5 py-28 sm:px-8 sm:py-32 lg:px-12 lg:py-36",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "mx-auto max-w-[1280px]",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "mb-14 flex flex-col justify-between gap-6 sm:flex-row sm:items-end",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-							className: "flex items-center gap-3 text-[13px] font-semibold uppercase tracking-[0.16em] text-copper",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "h-px w-10 bg-copper/60" }), "Founders"]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-							className: "mt-6 font-display text-[clamp(30px,4vw,48px)] font-semibold leading-[1.08] text-espresso",
-							children: "Built from the mission out."
-						})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-							className: "max-w-md text-base leading-7 text-cocoa",
-							children: "The founding team shaping the AIGIS software architecture and its operational deployment."
-						})]
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-						className: "grid gap-6 lg:grid-cols-2",
-						children: founders.map((founder) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
-							className: "founder-stage relative min-h-[430px] overflow-hidden rounded-3xl bg-white shadow-[0_30px_70px_-40px_rgba(42,23,16,0.35)]",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+										className: "flex items-center gap-3 text-[13px] font-semibold uppercase tracking-[0.16em] text-copper",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "h-px w-10 bg-copper/60" }),
+											"The foundation behind AIGIS"
+										]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+										className: "mt-6 font-display text-[clamp(30px,4vw,48px)] font-semibold leading-[1.08] text-espresso",
+										children: [
+											"From the house of ",
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "text-copper", children: "Anormos." })
+										]
+									})
+								]
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "mt-14",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "relative overflow-hidden rounded-3xl border border-espresso/10 bg-espresso p-6 shadow-[0_40px_90px_-40px_rgba(42,23,16,0.55)] sm:p-10 lg:p-14",
 							children: [
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
-									src: aigis_logo_dark_png_asset_default.url,
-									alt: "AIGIS",
-									className: "absolute left-5 top-5 z-20 h-8 w-auto sm:left-6 sm:top-6 sm:h-10"
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "pointer-events-none absolute inset-0 opacity-[0.35]",
+									"aria-hidden": "true",
+									style: { backgroundImage: "linear-gradient(rgba(250,247,243,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(250,247,243,0.05) 1px, transparent 1px)", backgroundSize: "56px 56px" }
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "founder-copy relative z-10 flex min-h-[430px] w-[47%] flex-col justify-center px-6 py-10 sm:px-8",
+									className: "relative flex flex-col items-center justify-center gap-8",
 									children: [
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-											className: "text-[13px] font-semibold uppercase tracking-[0.14em] text-copper",
-											children: founder.role
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h3", {
-											className: "founder-name mt-4 font-display font-semibold uppercase leading-[0.92]",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: founder.name }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: founder.surname })]
-										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-											className: "mt-6 max-w-[14rem] text-sm leading-6 text-cocoa",
+											className: "flex items-center gap-4 text-[13px] font-semibold uppercase tracking-[0.16em] text-copper-light",
 											children: [
-												"“",
-												founder.quote,
-												"”"
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "h-px w-10 bg-copper-light/70" }),
+												"FROM THE HOUSE OF",
+												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "h-px w-10 bg-copper-light/70" })
 											]
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+											src: "/assets/anormos-logo-white.png",
+											alt: "Anormos",
+											className: "w-full max-w-xl h-auto"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+											className: "text-lg leading-8 text-warm-white/70",
+											children: "Build What's Next."
 										})
 									]
-								}),
-								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "founder-portrait absolute inset-y-0 right-0 w-[54%] bg-black",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
-										src: founder.image,
-										alt: `${founder.name} ${founder.surname}, AIGIS ${founder.role}`,
-										width: 1024,
-										height: 1280,
-										loading: "lazy",
-										className: "h-full w-full object-contain object-bottom"
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: "media-glass absolute inset-0",
-										"aria-hidden": "true"
-									})]
 								})
 							]
-						}, founder.name))
-					})]
-				})
+						})
+					})
+				]
+			})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AigisFooter, {})
 		]
