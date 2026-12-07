@@ -24,6 +24,13 @@ var headers = ((m) => function headersRouteRule(event) {
 //#endregion
 //#region #nitro/virtual/public-assets-data
 var public_assets_data_default = {
+	"/assets/anormos-logo-white.png": {
+		"type": "image/png",
+		"etag": "\"6035-edz2n0ZbUIA/GXwwSq5Ohfv+2LQ\"",
+		"mtime": "2026-12-07T11:15:39.731Z",
+		"size": 24629,
+		"path": "../public/assets/anormos-logo-white.png"
+	},
 	"/favicon.png": {
 		"type": "image/png",
 		"etag": "\"1478-sIAs/XKzx2R4GKQf2j0CsaFcQ2o\"",
@@ -33,9 +40,9 @@ var public_assets_data_default = {
 	},
 	"/assets/about-Dh7xgz_8.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"3afa-tmgas+wrWO7ETFe0K+lx9dYmNXs\"",
+		"etag": "\"3a2d-7wFNjM8EOln/YtMBcd9JEsF0LA0\"",
 		"mtime": "2026-09-30T16:45:56.272Z",
-		"size": 15098,
+		"size": 14893,
 		"path": "../public/assets/about-Dh7xgz_8.js"
 	},
 	"/assets/aigis-drone-hero-D2NWrKom.jpg": {
@@ -103,9 +110,9 @@ var public_assets_data_default = {
 	},
 	"/assets/index-BjMRh6UI.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"7b55b-ItmtrLgZHlKlOLgVqZAD0W2q538\"",
+		"etag": "\"7b58e-hhracB9/68Rgq0haEuRxSZCKr1E\"",
 		"mtime": "2026-09-30T16:45:56.272Z",
-		"size": 505179,
+		"size": 505230,
 		"path": "../public/assets/index-BjMRh6UI.js"
 	},
 	"/assets/core-CX1-cgRx.js": {
