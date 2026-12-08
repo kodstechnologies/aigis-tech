@@ -46,7 +46,15 @@ function serveFile(req, res, file) {
 }
 
 http.createServer((req, res) => {
-  const url = decodeURIComponent((req.url || "/").split("?")[0]);
+  //const url = decodeURIComponent((req.url || "/").split("?")[0]);
+  let url;
+
+try {
+  url = decodeURIComponent((req.url || "/").split("?")[0]);
+} catch (error) {
+  res.writeHead(400, { "Content-Type": "text/plain" });
+  return res.end("Bad Request");
+}
   if (req.method === "GET" || req.method === "HEAD") {
     const file = path.normalize(path.join(PUBLIC, url));
     if (file.startsWith(PUBLIC + path.sep) && fs.existsSync(file) && fs.statSync(file).isFile()) {
